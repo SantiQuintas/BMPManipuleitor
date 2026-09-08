@@ -880,15 +880,15 @@ void generarArchSal(CampoConfig filtro, const char* archOriginal, char* archSali
 
     if(filtro.conParametro)
     {
-        snprintf(archSalida, 128, "46737706_%s-%d_%s", nombreFiltroLimpio, filtro.valor, archOriginal);
+        snprintf(archSalida, 128, "GAUSS_%s-%d_%s", nombreFiltroLimpio, filtro.valor, archOriginal);
     }
     else if(strcmp(archConcatenar, "nulo") != 0)
     {
-        snprintf(archSalida, 128, "46737706_%s_%s_%s", nombreFiltroLimpio, archOriginal, archConcatenar);
+        snprintf(archSalida, 128, "GAUSS_%s_%s_%s", nombreFiltroLimpio, archOriginal, archConcatenar);
     }
     else
     {
-        snprintf(archSalida, 128, "46737706_%s_%s", nombreFiltroLimpio, archOriginal);
+        snprintf(archSalida, 128, "GAUSS_%s_%s", nombreFiltroLimpio, archOriginal);
     }
 }
 ////////////////////////////////////////////////////////////////////////////////////////////////////////

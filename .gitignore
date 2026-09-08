@@ -1,0 +1,7 @@
+# Archivos generados por Code::Blocks
+bin/
+obj/
+
+# Resultados BMP generados por el programa
+GAUSS_*.bmp
+46737706_*.bmp

@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1762601556 source:c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_borgono.c
+	"funciones_borgono.h"
+
+1762601556 c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_borgono.h
+	"funciones_grupo.h"
+
+1762602802 c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_grupo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<stdbool.h>
+	"funciones_borgono.h"
+	"funciones_ocampo.h"
+	"funciones_quintas.h"
+
+1762601556 c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_ocampo.h
+	"funciones_grupo.h"
+
+1762602802 c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_quintas.h
+	"funciones_grupo.h"
+
+1762609278 source:c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_grupo.c
+	"funciones_grupo.h"
+
+1762601556 source:c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_ocampo.c
+	"funciones_ocampo.h"
+
+1762609597 source:c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\funciones_quintas.c
+	"funciones_quintas.h"
+
+1762603725 source:c:\users\administrator\git\bmpmanipuleitor\bmpmanipuleitor\main.c
+	"funciones_grupo.h"
+	"funciones_quintas.h"
+	"funciones_borgono.h"
+	"funciones_ocampo.h"
+
